@@ -12,8 +12,8 @@ Data Engineer with an M.S. in Business Analytics from Santa Clara University. I 
 
 Used Luma customer events to engineer early-journey features, predict purchase propensity, segment customers, and prototype next-best actions. The tuned random forest reached **0.819 ROC-AUC** on the held-out test set; recommendations are framed as decision support and would need controlled experiments before rollout.
 
-- [Capstone model and recommendations](https://github.com/ishaans799-lab/luma-customer-next-best-actions)
-- [Exploratory analysis and baseline models](https://github.com/ishaans799-lab/luma-customer-purchase-eda)
+- [Luma purchase prediction and next-best actions](https://github.com/ishaans799-lab/luma-customer-purchase-next-best-actions)
+- [Luma customer purchase EDA and baselines](https://github.com/ishaans799-lab/luma-customer-purchase-eda)
 
 ### Adaptive Pricing with Bandit Simulation
 
@@ -25,7 +25,7 @@ Compared **Thompson sampling** and **epsilon-greedy** policies for time-based tr
 
 Analyzed roughly 426K marketplace listings, prepared a 376,956-row modeling set, and compared tuned Ridge and Lasso regressions. Both models reached **R² = 0.459**.
 
-- [Vehicle price analysis](https://github.com/ishaans799-lab/used-vehicle-price-modeling)
+- [Used-vehicle price modeling](https://github.com/ishaans799-lab/used-vehicle-price-modeling)
 
 ### Bank Campaign Response Modeling
 
@@ -37,7 +37,7 @@ Compared four classifiers for term-deposit outreach and used average precision t
 
 Explored how prior habits and trip context relate to coupon acceptance. Frequent bar visitors accepted at **77% vs. 37%** for infrequent visitors; frequent coffee-house visitors accepted at **68% vs. 45%**.
 
-- [Coupon acceptance notebook and report](https://github.com/ishaans799-lab/coupon-acceptance-analysis)
+- [Coupon acceptance analysis](https://github.com/ishaans799-lab/coupon-acceptance-analysis)
 
 ## Tools Across These Projects
 
@@ -53,8 +53,8 @@ Explored how prior habits and trip context relate to coupon acceptance. Frequent
 <details>
 <summary>Projects from ishaans799-lab</summary>
 
-- [Customer purchase EDA](https://github.com/ishaans799-lab/luma-customer-purchase-eda)
-- [Customer purchase capstone](https://github.com/ishaans799-lab/luma-customer-next-best-actions)
+- [Luma customer purchase EDA](https://github.com/ishaans799-lab/luma-customer-purchase-eda)
+- [Luma customer purchase next-best actions](https://github.com/ishaans799-lab/luma-customer-purchase-next-best-actions)
 - [Coupon acceptance analysis](https://github.com/ishaans799-lab/coupon-acceptance-analysis)
 - [Bank marketing response modeling](https://github.com/ishaans799-lab/bank-marketing-response-modeling)
 - [Used-vehicle price analysis](https://github.com/ishaans799-lab/used-vehicle-price-modeling)
