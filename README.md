@@ -6,6 +6,16 @@ Data Engineer at Adobe with an M.S. in Business Analytics from Santa Clara Unive
 
 [LinkedIn](https://www.linkedin.com/in/ishaan-singh-442b05252/) · [Current GitHub](https://github.com/ishaans799-lab) · [Earlier GitHub](https://github.com/isingh268)
 
+## Applied AI Engineering
+
+### Deal-Intake Agent | Adobe
+
+Built a production Claude API agent integrated with Dynamics to retrieve deal-intake context and support case creation. Sales users reviewed and approved its use in the workflow.
+
+### Quote-to-Cash MCP Server | Adobe
+
+Developed a read-only FastMCP server connecting SAP, Salesforce, and Dynamics for accounting workflows such as quote-to-order status checks, invoice reconciliation, account lookup, and mismatch analysis.
+
 ## Selected Projects
 
 ### Customer Purchase Prediction and Next-Best Actions
