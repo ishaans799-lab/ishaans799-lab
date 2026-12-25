@@ -1,8 +1,8 @@
 # Ishaan Singh
 
-**Data Engineer | Applied AI | Machine Learning**
+**Technical Builder | Applied AI | Machine Learning**
 
-Data Engineer with an M.S. in Business Analytics from Santa Clara University. I build practical data and ML systems, and I'm especially interested in applied AI, enterprise integrations, and customer-facing technical work. My experience also includes customer discovery and API solution design at Sikka.ai. This page brings together selected public projects from both of my GitHub accounts.
+Technical builder with an M.S. in Business Analytics from Santa Clara University. I build practical data and ML systems, and I'm especially interested in applied AI, enterprise integrations, and customer-facing technical work. My experience also includes customer discovery and API solution design at Sikka.ai. This page brings together selected public projects from both of my GitHub accounts.
 
 [LinkedIn](https://www.linkedin.com/in/ishaan-singh-442b05252/) · [Current GitHub](https://github.com/ishaans799-lab) · [Earlier GitHub](https://github.com/isingh268)
 
