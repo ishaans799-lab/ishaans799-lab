@@ -31,7 +31,7 @@ Analyzed roughly 426K marketplace listings, prepared a 376,956-row modeling set,
 
 Compared four classifiers for term-deposit outreach and used average precision to account for the imbalanced target. Logistic regression led this run at **0.453 average precision** and **0.798 ROC-AUC**; call duration was excluded to avoid leakage in pre-call targeting.
 
-- [Bank marketing classifier comparison](https://github.com/ishaans799-lab/bank-marketing-response-modeling)
+- [Bank marketing response modeling](https://github.com/ishaans799-lab/bank-marketing-response-modeling)
 
 ### Coupon Acceptance Analysis
 
