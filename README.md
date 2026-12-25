@@ -21,6 +21,12 @@ Compared **Thompson sampling** and **epsilon-greedy** policies for time-based tr
 
 - [Reinforcement learning pricing project](https://github.com/isingh268/RLFinalProject)
 
+### Earnings-Call Sentiment and Stock Direction
+
+Explored whether earnings-call language, sentiment features, and financial indicators could help classify stock direction for a healthcare company. Compared linear and tree-based models, neural networks, and BERT-derived sentiment features using cross-validation and standard classification metrics.
+
+- [Healthcare stock prediction from earnings calls](https://github.com/isingh268/Projects/blob/main/OMIS116FinalProject_FinalVersion_(1).ipynb) · [Portfolio write-up](https://www.datascienceportfol.io/isingh/projects/2)
+
 ### Used-Vehicle Price Modeling
 
 Analyzed roughly 426K marketplace listings, prepared a 376,956-row modeling set, and compared tuned Ridge and Lasso regressions. Both models reached **R² = 0.459**.
@@ -41,7 +47,7 @@ Explored how prior habits and trip context relate to coupon acceptance. Frequent
 
 ## Tools Across These Projects
 
-**Python** · **pandas** · **scikit-learn** · **Streamlit** · **Jupyter** · **R** · **NLP** · **data visualization**
+**Python** · **pandas** · **scikit-learn** · **Transformers** · **PyTorch** · **Streamlit** · **Jupyter** · **R** · **NLP** · **data visualization**
 
 ## Education
 
@@ -57,17 +63,21 @@ Explored how prior habits and trip context relate to coupon acceptance. Frequent
 - [Luma customer purchase next-best actions](https://github.com/ishaans799-lab/luma-customer-purchase-next-best-actions)
 - [Coupon acceptance analysis](https://github.com/ishaans799-lab/coupon-acceptance-analysis)
 - [Bank marketing response modeling](https://github.com/ishaans799-lab/bank-marketing-response-modeling)
-- [Used-vehicle price analysis](https://github.com/ishaans799-lab/used-vehicle-price-modeling)
+- [Used-vehicle price modeling](https://github.com/ishaans799-lab/used-vehicle-price-modeling)
 
 </details>
 
 <details>
-<summary>Projects from isingh268</summary>
+<summary>Earlier projects from isingh268</summary>
 
-- [Reinforcement learning and dynamic pricing](https://github.com/isingh268/RLFinalProject)
-- [Collection of analytics notebooks](https://github.com/isingh268/Projects) - Amazon review analysis, actor-network graph mining, Yelp rating prediction, Premier League analysis, econometrics, earnings-call market analysis, and R-based marketing analysis.
-- [Scholarship finder prototype](https://github.com/isingh268/ScholarshipRecommender)
-- [Scholarship finder and calendar prototype](https://github.com/isingh268/NLPProject)
+- [Adaptive pricing with reinforcement learning](https://github.com/isingh268/RLFinalProject)
+- [Earnings-call sentiment and stock-direction modeling](https://github.com/isingh268/Projects/blob/main/OMIS116FinalProject_FinalVersion_(1).ipynb) - combined earnings-call text and financial features; compared classical ML, neural models, and BERT-derived sentiment.
+- [Yelp restaurant rating prediction](https://github.com/isingh268/Projects/blob/main/Machine_LearningFinal_Project_YelpRatings.ipynb) - combined restaurant attributes with review-derived sentiment and topic features for a rating-regression task.
+- [Amazon sales data analysis](https://github.com/isingh268/Projects/blob/main/AmazonProject%20(1).ipynb) - cleaned transaction data, explored customer segments, and modeled sales and demand patterns.
+- [Sistema.bio digital campaign analysis](https://github.com/isingh268/Projects/blob/main/Sistema_FinalProject.R) - used R, regression, and clustering to study Meta and Google advertising performance.
+- [Actor collaboration graph mining](https://github.com/isingh268/Projects/blob/main/GraphMining_Project%20(1).ipynb)
+- [Premier League data analysis](https://github.com/isingh268/Projects/blob/main/Premier%20League%20Data%20Analysis%20Project.ipynb)
+- [Econometrics project](https://github.com/isingh268/Projects/blob/main/EconometricsProject.Rmd)
 - [Streamlit GPT-3.5 chatbot starter](https://github.com/isingh268/chatbot)
 
 </details>
